@@ -1,0 +1,53 @@
+MERCADE describes spot trading and contract trading as two ways to access digital asset markets. The distinction matters before an order is placed. A spot purchase generally exchanges one asset for another, while a contract creates exposure under a separate set of product terms. Similar charts do not make those obligations equivalent.
+The [[https://mercade.ink/|MERCADE exchange]] website presents both product categories alongside mobile access. This article explains the mechanics a reader should understand when comparing those categories. Examples are hypothetical and do not describe the platform's fees, available order types, or contract specifications.
+What a spot trade changes
+A spot trade changes the quantities of assets in an account. Suppose a fictional token costs 20 quote units and a buyer purchases 10 tokens. Before fees, the transaction exchanges 200 quote units for 10 tokens. If the token later trades at 18 quote units, those 10 tokens have a market value of 180 quote units. The 20-unit decline is an unrealized loss until the position is disposed of, subject to the accounting convention being used.
+The word spot does not settle the custody question. A balance held with a platform may represent a claim recorded in its ledger rather than coins controlled through the customer's own private keys. Withdrawal rights, supported networks, and the handling of customer assets therefore deserve a separate review.
+A fully paid spot purchase also differs from buying through borrowed funds. Without borrowing, a decline in the token's price alone does not create a margin liquidation threshold. Borrowing changes that analysis. Neither arrangement removes market, operational, or custody risk.
+What a contract changes
+A contract sets rules for exposure to an underlying price. Its value may move with that price, but the contract can have its own settlement currency, reference price, collateral requirements, and expiry or funding arrangements. Some contracts settle in cash; others have different settlement mechanics. The specification determines the obligation.
+Read the contract before interpreting its trading screen. A position size of 100 contracts means little without the contract multiplier. A balance of 200 collateral units also says little about the full market exposure it supports.
+Consider a simplified linear contract with 1,000 quote units of notional exposure and 200 units of collateral. The exposure is five times the collateral. A 2% adverse price move corresponds to roughly 20 quote units of loss, or 10% of that starting collateral, before costs. This is arithmetic, not a recommended leverage level or a liquidation estimate. Maintenance margin and other product rules can force closure before collateral is exhausted.
+Compare the obligations in the same units
+Spot and contract products become easier to compare when the questions stay consistent.
+Question	Fully paid spot purchase	Contract position
+What is acquired	An asset balance subject to custody terms	Rights and obligations defined by a contract
+What determines exposure	Asset quantity and market price	Contract quantity, multiplier, and reference price
+What capital supports the position	Purchase cost plus applicable fees	Collateral and applicable margin requirements
+What can close the position	A sale or another asset disposal	An offsetting trade, settlement, expiry, or liquidation
+What must be checked separately	Withdrawal and asset custody terms	Settlement, margin, funding, and liquidation terms
+
+Use the same quote currency and timestamp when comparing examples. Otherwise, a change in the exchange rate can be mistaken for a difference between products. Also distinguish an account balance from available funds: open orders or existing obligations may reserve part of the displayed amount.
+Price labels have different jobs
+The last traded price records an executed transaction. The best bid and ask show currently displayed buying and selling interest. A mark price or index price, where a product uses one, may serve a different purpose such as valuing collateral or triggering risk controls.
+Those labels should not be substituted for each other. An attractive last price may no longer be executable. A derivative's risk engine may react to a reference that differs from the chart being watched. Before using a contract, identify which price drives profit and loss, which determines liquidation, and which is used for settlement.
+Four situations that expose the difference
+A reader comparing MERCADE product categories can test their understanding with ordinary scenarios rather than a forecast.
+Situation	Question to answer before proceeding
+Moving assets to a personal wallet	Does the transaction acquire a withdrawable asset, and on which supported network
+Holding a position overnight	Are there ongoing funding, borrowing, or other carrying charges
+A sharp market move	Can losses trigger forced closure or additional obligations
+Leaving the market entirely	What closes the position, settles obligations, and makes funds available
+
+A complete answer should identify both the product rule and the relevant account restriction. A product may permit withdrawals in principle while a particular account faces eligibility checks or temporary restrictions. Reading both layers avoids treating a general description as an unconditional promise.
+Keep current features separate from the roadmap
+MERCADE's About page separates its trading description from longer-term Web3 development topics. Planned identity, storage, privacy, or AI tools should not be treated as evidence that a particular trading function is already available.
+For a product comparison, concentrate on the terms that govern the specific transaction now. A roadmap does not establish execution quality, licensing, solvency, or protection against losses. Local eligibility and the legal status of each service must be checked independently.
+Frequently asked questions
+Does spot trading eliminate risk
+No. A fully paid spot purchase avoids the margin mechanics of a leveraged position, but the asset can still lose value and the platform can still present custody or operational risks.
+Does a contract mean owning the underlying coin
+Not necessarily. The contract specification determines what is delivered or settled. Exposure to a price should not be confused with control of a withdrawable cryptocurrency.
+Is collateral the same as position size
+No. Collateral supports a position, while position size describes exposure. A contract multiplier and the current reference price may be needed to calculate that exposure correctly.
+Can a limit order remove contract risk
+No. A limit order addresses an execution price condition. It does not change the product's settlement rules, margin requirements, custody arrangements, or potential market loss.
+Can a profitable position have negative cash flows
+Yes. Funding, borrowing charges, or other costs can create cash outflows while a position has an unrealized gain. Review each component rather than only the headline profit figure.
+Are mobile and desktop descriptions enough to establish availability
+No. Product availability can depend on location, account eligibility, and current service conditions. A general mobile-access statement does not establish eligibility for every product.
+Does a Web3 roadmap describe live trading features
+Not by itself. Planned development and currently available functions are different categories. Check the relevant product information before treating a roadmap item as an operating feature.
+What is the useful first comparison
+Write down what is acquired, how exposure is calculated, what can force the position to close, and how funds can leave the platform. If an answer remains unclear, resolve it before considering a transaction.
+Educational information only, not a recommendation to open an account, trade, or invest. Digital assets can lose substantial value.
